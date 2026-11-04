@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 160" width="260" height="160" role="img" aria-label="HairJourney HJ">
+  <defs>
+    <linearGradient id="jGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6C3BF5"/>
+      <stop offset="55%" stop-color="#623CEA"/>
+      <stop offset="100%" stop-color="#4B20C9"/>
+    </linearGradient>
+  </defs>
+  <!-- H: custom stems + soft S-curve fashion crossbar (not stock font) -->
+  <g fill="#111111">
+    <path d="M28 18 L52 18 L52 22 L48 22 L48 138 L52 138 L52 142 L28 142 L28 138 L32 138 L32 22 L28 22 Z"/>
+    <path d="M86 18 L110 18 L110 22 L106 22 L106 138 L110 138 L110 142 L86 142 L86 138 L90 138 L90 22 L86 22 Z"/>
+    <path d="M46 68 C 62 52, 76 92, 92 68 C 93.8 71.5, 94.2 75, 93.6 78.5 C 77 102, 63 62, 46.4 78.5 C 45.8 75, 45.6 71.5, 46 68 Z"/>
+  </g>
+  <!-- J: prefer Bodoni when font available; Georgia fallback -->
+  <text x="118" y="132" fill="url(#jGrad)"
+        font-family="Bodoni Moda, Georgia, Times New Roman, serif"
+        font-weight="800" font-size="148">J</text>
+</svg>
